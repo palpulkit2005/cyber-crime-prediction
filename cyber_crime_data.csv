@@ -1,0 +1,1321 @@
+Year,State,Crime_Type,Reported_Cases,Solved_Cases,Pending_Cases,Financial_Loss_INR
+2015,Delhi,Online Financial Fraud,1947,1065,882,84961056
+2015,Delhi,Phishing,1239,486,753,60590824
+2015,Delhi,Identity Theft,873,614,259,9397944
+2015,Delhi,Hacking,620,320,300,28956743
+2015,Delhi,Cyber Bullying,469,337,132,11703256
+2015,Delhi,Ransomware,247,148,99,1944328
+2015,Delhi,Social Media Fraud,1087,689,398,42516861
+2015,Delhi,Data Theft,516,405,111,23318272
+2015,Haryana,Online Financial Fraud,1029,450,579,26756516
+2015,Haryana,Phishing,532,223,309,19012191
+2015,Haryana,Identity Theft,458,359,99,9005260
+2015,Haryana,Hacking,319,179,140,4314861
+2015,Haryana,Cyber Bullying,211,119,92,3209504
+2015,Haryana,Ransomware,149,81,68,6328107
+2015,Haryana,Social Media Fraud,553,271,282,23475785
+2015,Haryana,Data Theft,311,163,148,5590151
+2015,Uttar Pradesh,Online Financial Fraud,3375,1393,1982,47236058
+2015,Uttar Pradesh,Phishing,1772,1247,525,61875207
+2015,Uttar Pradesh,Identity Theft,1528,1071,457,39195048
+2015,Uttar Pradesh,Hacking,1143,471,672,11605854
+2015,Uttar Pradesh,Cyber Bullying,840,472,368,25565924
+2015,Uttar Pradesh,Ransomware,518,329,189,15493935
+2015,Uttar Pradesh,Social Media Fraud,1791,871,920,11438763
+2015,Uttar Pradesh,Data Theft,941,420,521,22004145
+2015,Maharashtra,Online Financial Fraud,4202,1913,2289,32034465
+2015,Maharashtra,Phishing,2308,1112,1196,80286649
+2015,Maharashtra,Identity Theft,1739,1222,517,60680856
+2015,Maharashtra,Hacking,1292,925,367,16167805
+2015,Maharashtra,Cyber Bullying,813,317,496,30492516
+2015,Maharashtra,Ransomware,563,237,326,15508969
+2015,Maharashtra,Social Media Fraud,1871,1241,630,46919127
+2015,Maharashtra,Data Theft,1099,533,566,36665625
+2015,Karnataka,Online Financial Fraud,3354,1306,2048,34580630
+2015,Karnataka,Phishing,2590,1965,625,94500866
+2015,Karnataka,Identity Theft,1464,1150,314,58624109
+2015,Karnataka,Hacking,1304,720,584,22495134
+2015,Karnataka,Cyber Bullying,769,581,188,19617138
+2015,Karnataka,Ransomware,478,233,245,14849012
+2015,Karnataka,Social Media Fraud,1738,1278,460,68013812
+2015,Karnataka,Data Theft,1119,609,510,37183136
+2015,Rajasthan,Online Financial Fraud,1435,921,514,12627992
+2015,Rajasthan,Phishing,887,327,560,24152643
+2015,Rajasthan,Identity Theft,597,247,350,5762920
+2015,Rajasthan,Hacking,502,214,288,23408463
+2015,Rajasthan,Cyber Bullying,358,181,177,11309648
+2015,Rajasthan,Ransomware,179,139,40,4779954
+2015,Rajasthan,Social Media Fraud,835,323,512,22461186
+2015,Rajasthan,Data Theft,418,322,96,12844204
+2015,Gujarat,Online Financial Fraud,1587,746,841,31613999
+2015,Gujarat,Phishing,1046,572,474,6247280
+2015,Gujarat,Identity Theft,790,595,195,8935855
+2015,Gujarat,Hacking,569,226,343,20057707
+2015,Gujarat,Cyber Bullying,373,241,132,14067604
+2015,Gujarat,Ransomware,259,103,156,11971118
+2015,Gujarat,Social Media Fraud,808,296,512,24214435
+2015,Gujarat,Data Theft,461,333,128,19072176
+2015,Tamil Nadu,Online Financial Fraud,2079,1619,460,37611818
+2015,Tamil Nadu,Phishing,1436,668,768,67667135
+2015,Tamil Nadu,Identity Theft,890,329,561,21875637
+2015,Tamil Nadu,Hacking,883,663,220,34160939
+2015,Tamil Nadu,Cyber Bullying,614,461,153,17406056
+2015,Tamil Nadu,Ransomware,311,216,95,10814949
+2015,Tamil Nadu,Social Media Fraud,1164,456,708,44936839
+2015,Tamil Nadu,Data Theft,612,472,140,9696329
+2015,Punjab,Online Financial Fraud,798,577,221,9494439
+2015,Punjab,Phishing,528,327,201,23419594
+2015,Punjab,Identity Theft,368,180,188,14713824
+2015,Punjab,Hacking,359,206,153,4119664
+2015,Punjab,Cyber Bullying,192,87,105,2098943
+2015,Punjab,Ransomware,142,57,85,3945448
+2015,Punjab,Social Media Fraud,523,319,204,7316719
+2015,Punjab,Data Theft,294,197,97,11246758
+2015,West Bengal,Online Financial Fraud,1511,612,899,70624615
+2015,West Bengal,Phishing,1071,519,552,28902308
+2015,West Bengal,Identity Theft,802,625,177,14347844
+2015,West Bengal,Hacking,670,241,429,20089220
+2015,West Bengal,Cyber Bullying,442,175,267,5001354
+2015,West Bengal,Ransomware,248,194,54,7891834
+2015,West Bengal,Social Media Fraud,1056,751,305,27489973
+2015,West Bengal,Data Theft,553,197,356,5481048
+2015,Telangana,Online Financial Fraud,3076,2179,897,47582131
+2015,Telangana,Phishing,1836,1143,693,80872592
+2015,Telangana,Identity Theft,1298,695,603,28346089
+2015,Telangana,Hacking,958,616,342,42187521
+2015,Telangana,Cyber Bullying,690,318,372,10798366
+2015,Telangana,Ransomware,450,322,128,4381881
+2015,Telangana,Social Media Fraud,1339,826,513,15502668
+2015,Telangana,Data Theft,921,450,471,10567772
+2015,Kerala,Online Financial Fraud,1464,621,843,26077359
+2015,Kerala,Phishing,757,304,453,4505407
+2015,Kerala,Identity Theft,506,216,290,3745506
+2015,Kerala,Hacking,467,306,161,10607144
+2015,Kerala,Cyber Bullying,307,177,130,13623193
+2015,Kerala,Ransomware,215,79,136,2830997
+2015,Kerala,Social Media Fraud,658,304,354,20204198
+2015,Kerala,Data Theft,380,141,239,8288801
+2015,Bihar,Online Financial Fraud,1107,438,669,47053737
+2015,Bihar,Phishing,618,473,145,5846336
+2015,Bihar,Identity Theft,546,412,134,26798051
+2015,Bihar,Hacking,419,293,126,14209022
+2015,Bihar,Cyber Bullying,298,122,176,8678672
+2015,Bihar,Ransomware,165,121,44,4261285
+2015,Bihar,Social Media Fraud,584,372,212,9922655
+2015,Bihar,Data Theft,294,166,128,6985446
+2015,Madhya Pradesh,Online Financial Fraud,1379,710,669,29631483
+2015,Madhya Pradesh,Phishing,924,481,443,33133208
+2015,Madhya Pradesh,Identity Theft,633,491,142,29267173
+2015,Madhya Pradesh,Hacking,521,259,262,15158268
+2015,Madhya Pradesh,Cyber Bullying,414,266,148,17055819
+2015,Madhya Pradesh,Ransomware,227,144,83,4078509
+2015,Madhya Pradesh,Social Media Fraud,883,389,494,32022803
+2015,Madhya Pradesh,Data Theft,498,203,295,16258249
+2015,Odisha,Online Financial Fraud,878,594,284,7728327
+2015,Odisha,Phishing,735,302,433,35389964
+2015,Odisha,Identity Theft,490,302,188,19706861
+2015,Odisha,Hacking,380,294,86,6232855
+2015,Odisha,Cyber Bullying,256,100,156,8378228
+2015,Odisha,Ransomware,135,81,54,4152515
+2015,Odisha,Social Media Fraud,544,318,226,21420844
+2015,Odisha,Data Theft,326,186,140,10426035
+2016,Delhi,Online Financial Fraud,2297,927,1370,23589410
+2016,Delhi,Phishing,1158,748,410,27603678
+2016,Delhi,Identity Theft,990,645,345,19813562
+2016,Delhi,Hacking,796,551,245,13670561
+2016,Delhi,Cyber Bullying,487,239,248,5889059
+2016,Delhi,Ransomware,272,209,63,6719945
+2016,Delhi,Social Media Fraud,1079,731,348,32245578
+2016,Delhi,Data Theft,690,483,207,18334424
+2016,Haryana,Online Financial Fraud,1033,820,213,38530084
+2016,Haryana,Phishing,792,319,473,34273020
+2016,Haryana,Identity Theft,502,203,299,15798748
+2016,Haryana,Hacking,396,140,256,10075946
+2016,Haryana,Cyber Bullying,294,141,153,7536591
+2016,Haryana,Ransomware,158,76,82,7320121
+2016,Haryana,Social Media Fraud,640,255,385,31914598
+2016,Haryana,Data Theft,358,171,187,15272403
+2016,Uttar Pradesh,Online Financial Fraud,3189,2549,640,111474088
+2016,Uttar Pradesh,Phishing,2456,959,1497,111420131
+2016,Uttar Pradesh,Identity Theft,1397,640,757,15976070
+2016,Uttar Pradesh,Hacking,1370,601,769,62990846
+2016,Uttar Pradesh,Cyber Bullying,946,346,600,4961148
+2016,Uttar Pradesh,Ransomware,469,292,177,19260273
+2016,Uttar Pradesh,Social Media Fraud,1832,1341,491,13878201
+2016,Uttar Pradesh,Data Theft,1182,907,275,46978445
+2016,Maharashtra,Online Financial Fraud,4549,3307,1242,30964171
+2016,Maharashtra,Phishing,2541,1032,1509,70395596
+2016,Maharashtra,Identity Theft,2074,1313,761,89806065
+2016,Maharashtra,Hacking,1347,916,431,18436209
+2016,Maharashtra,Cyber Bullying,999,668,331,49060106
+2016,Maharashtra,Ransomware,665,249,416,21768045
+2016,Maharashtra,Social Media Fraud,2037,1523,514,75228493
+2016,Maharashtra,Data Theft,1161,454,707,15393693
+2016,Karnataka,Online Financial Fraud,4524,2516,2008,182243199
+2016,Karnataka,Phishing,2675,1625,1050,30845054
+2016,Karnataka,Identity Theft,2017,979,1038,62548732
+2016,Karnataka,Hacking,1467,942,525,69428339
+2016,Karnataka,Cyber Bullying,884,511,373,20492488
+2016,Karnataka,Ransomware,588,237,351,6488143
+2016,Karnataka,Social Media Fraud,2030,988,1042,49238958
+2016,Karnataka,Data Theft,1226,779,447,28849607
+2016,Rajasthan,Online Financial Fraud,1538,688,850,48406675
+2016,Rajasthan,Phishing,971,355,616,23136989
+2016,Rajasthan,Identity Theft,706,318,388,21716988
+2016,Rajasthan,Hacking,564,375,189,19264932
+2016,Rajasthan,Cyber Bullying,413,203,210,16699427
+2016,Rajasthan,Ransomware,240,130,110,7960934
+2016,Rajasthan,Social Media Fraud,833,483,350,31780412
+2016,Rajasthan,Data Theft,529,404,125,14633981
+2016,Gujarat,Online Financial Fraud,1818,1290,528,34815211
+2016,Gujarat,Phishing,1294,740,554,13216337
+2016,Gujarat,Identity Theft,709,516,193,5317894
+2016,Gujarat,Hacking,591,295,296,7555787
+2016,Gujarat,Cyber Bullying,426,291,135,2411470
+2016,Gujarat,Ransomware,297,218,79,6460275
+2016,Gujarat,Social Media Fraud,891,552,339,9253271
+2016,Gujarat,Data Theft,520,406,114,25893868
+2016,Tamil Nadu,Online Financial Fraud,2688,1316,1372,96619964
+2016,Tamil Nadu,Phishing,1715,899,816,58035580
+2016,Tamil Nadu,Identity Theft,954,423,531,27312040
+2016,Tamil Nadu,Hacking,782,332,450,33339547
+2016,Tamil Nadu,Cyber Bullying,712,427,285,30443794
+2016,Tamil Nadu,Ransomware,427,176,251,10748039
+2016,Tamil Nadu,Social Media Fraud,1323,510,813,51583581
+2016,Tamil Nadu,Data Theft,730,409,321,8599607
+2016,Punjab,Online Financial Fraud,919,696,223,6441463
+2016,Punjab,Phishing,608,292,316,16451804
+2016,Punjab,Identity Theft,469,268,201,4120254
+2016,Punjab,Hacking,328,239,89,11050809
+2016,Punjab,Cyber Bullying,265,172,93,10422618
+2016,Punjab,Ransomware,132,67,65,3864792
+2016,Punjab,Social Media Fraud,532,388,144,14212785
+2016,Punjab,Data Theft,329,241,88,9118437
+2016,West Bengal,Online Financial Fraud,2157,1324,833,93316874
+2016,West Bengal,Phishing,1188,682,506,34349234
+2016,West Bengal,Identity Theft,762,403,359,35265508
+2016,West Bengal,Hacking,698,300,398,14133455
+2016,West Bengal,Cyber Bullying,435,157,278,20330038
+2016,West Bengal,Ransomware,283,138,145,9036607
+2016,West Bengal,Social Media Fraud,900,427,473,32972855
+2016,West Bengal,Data Theft,599,474,125,19716742
+2016,Telangana,Online Financial Fraud,3142,2176,966,143431527
+2016,Telangana,Phishing,2192,1717,475,88096990
+2016,Telangana,Identity Theft,1580,634,946,59974600
+2016,Telangana,Hacking,1087,651,436,37430419
+2016,Telangana,Cyber Bullying,902,715,187,16209184
+2016,Telangana,Ransomware,507,348,159,10440234
+2016,Telangana,Social Media Fraud,1543,568,975,61689820
+2016,Telangana,Data Theft,946,750,196,24523920
+2016,Kerala,Online Financial Fraud,1679,898,781,68361654
+2016,Kerala,Phishing,835,500,335,34312396
+2016,Kerala,Identity Theft,745,536,209,4964443
+2016,Kerala,Hacking,494,183,311,4899345
+2016,Kerala,Cyber Bullying,386,258,128,15369528
+2016,Kerala,Ransomware,244,166,78,10013570
+2016,Kerala,Social Media Fraud,698,317,381,23023809
+2016,Kerala,Data Theft,488,171,317,13741260
+2016,Bihar,Online Financial Fraud,1309,475,834,30186849
+2016,Bihar,Phishing,903,588,315,14172247
+2016,Bihar,Identity Theft,618,313,305,26821515
+2016,Bihar,Hacking,408,251,157,9327819
+2016,Bihar,Cyber Bullying,289,216,73,3884655
+2016,Bihar,Ransomware,163,82,81,6078883
+2016,Bihar,Social Media Fraud,746,596,150,13678874
+2016,Bihar,Data Theft,362,148,214,11174663
+2016,Madhya Pradesh,Online Financial Fraud,1948,1296,652,61916357
+2016,Madhya Pradesh,Phishing,1066,812,254,29167089
+2016,Madhya Pradesh,Identity Theft,679,349,330,5447277
+2016,Madhya Pradesh,Hacking,540,193,347,13714701
+2016,Madhya Pradesh,Cyber Bullying,440,221,219,10523559
+2016,Madhya Pradesh,Ransomware,289,198,91,8478840
+2016,Madhya Pradesh,Social Media Fraud,871,656,215,13569631
+2016,Madhya Pradesh,Data Theft,481,365,116,13866937
+2016,Odisha,Online Financial Fraud,1212,746,466,41698574
+2016,Odisha,Phishing,690,316,374,13463387
+2016,Odisha,Identity Theft,455,338,117,8074480
+2016,Odisha,Hacking,402,283,119,16189378
+2016,Odisha,Cyber Bullying,277,156,121,13783957
+2016,Odisha,Ransomware,178,127,51,8119457
+2016,Odisha,Social Media Fraud,675,292,383,20450936
+2016,Odisha,Data Theft,298,191,107,14301235
+2017,Delhi,Online Financial Fraud,2307,1256,1051,15256015
+2017,Delhi,Phishing,1700,673,1027,11642550
+2017,Delhi,Identity Theft,955,362,593,24333689
+2017,Delhi,Hacking,808,396,412,5892923
+2017,Delhi,Cyber Bullying,507,265,242,3915956
+2017,Delhi,Ransomware,365,161,204,6786525
+2017,Delhi,Social Media Fraud,1223,657,566,6206397
+2017,Delhi,Data Theft,609,449,160,3078792
+2017,Haryana,Online Financial Fraud,1216,693,523,24306912
+2017,Haryana,Phishing,772,541,231,33083416
+2017,Haryana,Identity Theft,506,250,256,8051334
+2017,Haryana,Hacking,422,277,145,6444522
+2017,Haryana,Cyber Bullying,287,220,67,2062272
+2017,Haryana,Ransomware,179,119,60,2106907
+2017,Haryana,Social Media Fraud,576,237,339,26695897
+2017,Haryana,Data Theft,310,134,176,1986405
+2017,Uttar Pradesh,Online Financial Fraud,3608,2269,1339,57272493
+2017,Uttar Pradesh,Phishing,2711,1668,1043,117181863
+2017,Uttar Pradesh,Identity Theft,1565,1148,417,51426461
+2017,Uttar Pradesh,Hacking,1285,896,389,55893798
+2017,Uttar Pradesh,Cyber Bullying,946,722,224,24076252
+2017,Uttar Pradesh,Ransomware,631,500,131,13420816
+2017,Uttar Pradesh,Social Media Fraud,2458,1212,1246,100691007
+2017,Uttar Pradesh,Data Theft,1262,564,698,29822541
+2017,Maharashtra,Online Financial Fraud,4586,1766,2820,29087001
+2017,Maharashtra,Phishing,3008,1078,1930,37440422
+2017,Maharashtra,Identity Theft,2331,1558,773,89128389
+2017,Maharashtra,Hacking,1605,1204,401,50914411
+2017,Maharashtra,Cyber Bullying,1076,446,630,38939680
+2017,Maharashtra,Ransomware,656,379,277,32557182
+2017,Maharashtra,Social Media Fraud,2271,811,1460,112843278
+2017,Maharashtra,Data Theft,1492,607,885,67704869
+2017,Karnataka,Online Financial Fraud,4979,2944,2035,164210613
+2017,Karnataka,Phishing,2707,1008,1699,85962253
+2017,Karnataka,Identity Theft,1887,1223,664,80444759
+2017,Karnataka,Hacking,1338,826,512,20615401
+2017,Karnataka,Cyber Bullying,1242,576,666,40345942
+2017,Karnataka,Ransomware,681,359,322,24170688
+2017,Karnataka,Social Media Fraud,2624,1587,1037,102674497
+2017,Karnataka,Data Theft,1535,826,709,43219824
+2017,Rajasthan,Online Financial Fraud,1526,1080,446,43354198
+2017,Rajasthan,Phishing,1129,442,687,50843994
+2017,Rajasthan,Identity Theft,779,511,268,9131311
+2017,Rajasthan,Hacking,712,306,406,9953325
+2017,Rajasthan,Cyber Bullying,495,376,119,7200583
+2017,Rajasthan,Ransomware,265,180,85,11799511
+2017,Rajasthan,Social Media Fraud,947,551,396,36343244
+2017,Rajasthan,Data Theft,573,402,171,17560743
+2017,Gujarat,Online Financial Fraud,1800,1362,438,79111375
+2017,Gujarat,Phishing,1446,571,875,20530136
+2017,Gujarat,Identity Theft,986,355,631,48378196
+2017,Gujarat,Hacking,688,463,225,30919200
+2017,Gujarat,Cyber Bullying,494,243,251,16002315
+2017,Gujarat,Ransomware,313,167,146,10040997
+2017,Gujarat,Social Media Fraud,1270,711,559,17593815
+2017,Gujarat,Data Theft,590,311,279,6430935
+2017,Tamil Nadu,Online Financial Fraud,2525,1661,864,51198159
+2017,Tamil Nadu,Phishing,2075,953,1122,19612075
+2017,Tamil Nadu,Identity Theft,1360,1015,345,23820537
+2017,Tamil Nadu,Hacking,895,388,507,25499045
+2017,Tamil Nadu,Cyber Bullying,695,324,371,4887789
+2017,Tamil Nadu,Ransomware,419,327,92,14398249
+2017,Tamil Nadu,Social Media Fraud,1542,616,926,25226554
+2017,Tamil Nadu,Data Theft,790,548,242,35117068
+2017,Punjab,Online Financial Fraud,1287,1020,267,63328766
+2017,Punjab,Phishing,848,324,524,9498201
+2017,Punjab,Identity Theft,486,291,195,4550906
+2017,Punjab,Hacking,443,278,165,13027034
+2017,Punjab,Cyber Bullying,258,119,139,3151222
+2017,Punjab,Ransomware,190,116,74,7235356
+2017,Punjab,Social Media Fraud,593,306,287,13768554
+2017,Punjab,Data Theft,371,258,113,5307751
+2017,West Bengal,Online Financial Fraud,2458,993,1465,111410063
+2017,West Bengal,Phishing,1241,582,659,53476593
+2017,West Bengal,Identity Theft,882,472,410,22264915
+2017,West Bengal,Hacking,701,469,232,30360351
+2017,West Bengal,Cyber Bullying,603,303,300,17419625
+2017,West Bengal,Ransomware,301,138,163,3689186
+2017,West Bengal,Social Media Fraud,1351,1012,339,54014522
+2017,West Bengal,Data Theft,654,373,281,18860414
+2017,Telangana,Online Financial Fraud,3614,1971,1643,39497288
+2017,Telangana,Phishing,2062,1605,457,55037634
+2017,Telangana,Identity Theft,1827,773,1054,54716356
+2017,Telangana,Hacking,1141,529,612,7248152
+2017,Telangana,Cyber Bullying,791,603,188,15399966
+2017,Telangana,Ransomware,553,309,244,12730229
+2017,Telangana,Social Media Fraud,1985,862,1123,98232043
+2017,Telangana,Data Theft,1175,803,372,30660647
+2017,Kerala,Online Financial Fraud,1487,1136,351,30278915
+2017,Kerala,Phishing,933,470,463,38020278
+2017,Kerala,Identity Theft,774,532,242,31512320
+2017,Kerala,Hacking,530,405,125,13096052
+2017,Kerala,Cyber Bullying,432,151,281,21471083
+2017,Kerala,Ransomware,232,87,145,5944255
+2017,Kerala,Social Media Fraud,811,339,472,27130161
+2017,Kerala,Data Theft,481,367,114,9313142
+2017,Bihar,Online Financial Fraud,1499,835,664,52012015
+2017,Bihar,Phishing,940,528,412,44887584
+2017,Bihar,Identity Theft,602,258,344,21379568
+2017,Bihar,Hacking,542,199,343,13676541
+2017,Bihar,Cyber Bullying,392,269,123,19455488
+2017,Bihar,Ransomware,212,137,75,3945661
+2017,Bihar,Social Media Fraud,876,451,425,33492092
+2017,Bihar,Data Theft,409,246,163,15292597
+2017,Madhya Pradesh,Online Financial Fraud,1920,1455,465,45827605
+2017,Madhya Pradesh,Phishing,1299,654,645,30353798
+2017,Madhya Pradesh,Identity Theft,846,343,503,7721920
+2017,Madhya Pradesh,Hacking,704,454,250,24520979
+2017,Madhya Pradesh,Cyber Bullying,409,203,206,5685690
+2017,Madhya Pradesh,Ransomware,311,229,82,5007291
+2017,Madhya Pradesh,Social Media Fraud,1106,451,655,19224341
+2017,Madhya Pradesh,Data Theft,512,244,268,18105930
+2017,Odisha,Online Financial Fraud,1434,632,802,42150360
+2017,Odisha,Phishing,880,685,195,28558395
+2017,Odisha,Identity Theft,532,335,197,10332558
+2017,Odisha,Hacking,510,270,240,18280566
+2017,Odisha,Cyber Bullying,273,144,129,12115697
+2017,Odisha,Ransomware,197,108,89,9282085
+2017,Odisha,Social Media Fraud,776,384,392,22895630
+2017,Odisha,Data Theft,381,241,140,7633337
+2018,Delhi,Online Financial Fraud,2397,1823,574,111638722
+2018,Delhi,Phishing,1862,1471,391,71732839
+2018,Delhi,Identity Theft,1261,874,387,33577080
+2018,Delhi,Hacking,897,410,487,30513126
+2018,Delhi,Cyber Bullying,608,283,325,19071903
+2018,Delhi,Ransomware,379,169,210,15812835
+2018,Delhi,Social Media Fraud,1582,673,909,8444425
+2018,Delhi,Data Theft,740,524,216,31644489
+2018,Haryana,Online Financial Fraud,1222,853,369,12472572
+2018,Haryana,Phishing,861,688,173,11766931
+2018,Haryana,Identity Theft,552,298,254,18152566
+2018,Haryana,Hacking,542,428,114,4408535
+2018,Haryana,Cyber Bullying,305,215,90,5239426
+2018,Haryana,Ransomware,229,148,81,2297560
+2018,Haryana,Social Media Fraud,829,355,474,19943495
+2018,Haryana,Data Theft,417,239,178,14960847
+2018,Uttar Pradesh,Online Financial Fraud,4828,3845,983,241274403
+2018,Uttar Pradesh,Phishing,3016,1184,1832,113862892
+2018,Uttar Pradesh,Identity Theft,2374,1170,1204,61140945
+2018,Uttar Pradesh,Hacking,1579,589,990,55662749
+2018,Uttar Pradesh,Cyber Bullying,1103,776,327,46817279
+2018,Uttar Pradesh,Ransomware,759,407,352,14777392
+2018,Uttar Pradesh,Social Media Fraud,2729,1939,790,73973870
+2018,Uttar Pradesh,Data Theft,1548,642,906,68975931
+2018,Maharashtra,Online Financial Fraud,4818,2019,2799,139831853
+2018,Maharashtra,Phishing,3101,1159,1942,15577388
+2018,Maharashtra,Identity Theft,2420,1690,730,15893896
+2018,Maharashtra,Hacking,2006,1445,561,25195436
+2018,Maharashtra,Cyber Bullying,1225,903,322,51499744
+2018,Maharashtra,Ransomware,832,597,235,7632787
+2018,Maharashtra,Social Media Fraud,2920,1991,929,48429187
+2018,Maharashtra,Data Theft,1769,1020,749,68569923
+2018,Karnataka,Online Financial Fraud,4996,2575,2421,74258119
+2018,Karnataka,Phishing,2995,2061,934,31001142
+2018,Karnataka,Identity Theft,1990,854,1136,25652280
+2018,Karnataka,Hacking,1938,1025,913,96061777
+2018,Karnataka,Cyber Bullying,1125,724,401,28341931
+2018,Karnataka,Ransomware,733,545,188,35845022
+2018,Karnataka,Social Media Fraud,3088,1348,1740,46122079
+2018,Karnataka,Data Theft,1585,760,825,60329269
+2018,Rajasthan,Online Financial Fraud,2060,1231,829,87106299
+2018,Rajasthan,Phishing,1395,504,891,10079797
+2018,Rajasthan,Identity Theft,936,532,404,15638977
+2018,Rajasthan,Hacking,689,476,213,29074089
+2018,Rajasthan,Cyber Bullying,514,269,245,8831216
+2018,Rajasthan,Ransomware,305,149,156,9267205
+2018,Rajasthan,Social Media Fraud,1169,443,726,5901153
+2018,Rajasthan,Data Theft,553,416,137,18847945
+2018,Gujarat,Online Financial Fraud,2081,1562,519,54414024
+2018,Gujarat,Phishing,1489,1148,341,11430905
+2018,Gujarat,Identity Theft,950,582,368,13107048
+2018,Gujarat,Hacking,851,379,472,8052216
+2018,Gujarat,Cyber Bullying,526,284,242,6799193
+2018,Gujarat,Ransomware,308,227,81,5980705
+2018,Gujarat,Social Media Fraud,1216,455,761,25635265
+2018,Gujarat,Data Theft,643,401,242,9157968
+2018,Tamil Nadu,Online Financial Fraud,3544,2723,821,33641056
+2018,Tamil Nadu,Phishing,1820,731,1089,59842722
+2018,Tamil Nadu,Identity Theft,1266,928,338,49300848
+2018,Tamil Nadu,Hacking,1217,714,503,60668027
+2018,Tamil Nadu,Cyber Bullying,685,363,322,13410347
+2018,Tamil Nadu,Ransomware,540,329,211,22290440
+2018,Tamil Nadu,Social Media Fraud,1573,1243,330,43161200
+2018,Tamil Nadu,Data Theft,950,747,203,21026308
+2018,Punjab,Online Financial Fraud,1258,771,487,13539058
+2018,Punjab,Phishing,798,348,450,7698909
+2018,Punjab,Identity Theft,648,398,250,13698898
+2018,Punjab,Hacking,442,240,202,14803337
+2018,Punjab,Cyber Bullying,366,281,85,8277872
+2018,Punjab,Ransomware,184,101,83,5622495
+2018,Punjab,Social Media Fraud,706,456,250,21143256
+2018,Punjab,Data Theft,368,186,182,8109496
+2018,West Bengal,Online Financial Fraud,2154,914,1240,80861420
+2018,West Bengal,Phishing,1541,688,853,46723518
+2018,West Bengal,Identity Theft,1188,553,635,50140187
+2018,West Bengal,Hacking,968,599,369,33979360
+2018,West Bengal,Cyber Bullying,530,411,119,12010760
+2018,West Bengal,Ransomware,414,252,162,2156048
+2018,West Bengal,Social Media Fraud,1162,762,400,35231910
+2018,West Bengal,Data Theft,631,431,200,27351666
+2018,Telangana,Online Financial Fraud,4035,2257,1778,21168779
+2018,Telangana,Phishing,2851,1422,1429,126995978
+2018,Telangana,Identity Theft,1748,1056,692,30005085
+2018,Telangana,Hacking,1270,887,383,34730145
+2018,Telangana,Cyber Bullying,1021,800,221,49376679
+2018,Telangana,Ransomware,670,291,379,21267321
+2018,Telangana,Social Media Fraud,2474,1282,1192,23626149
+2018,Telangana,Data Theft,1325,751,574,40276913
+2018,Kerala,Online Financial Fraud,2147,1338,809,51794383
+2018,Kerala,Phishing,1171,629,542,12094039
+2018,Kerala,Identity Theft,918,667,251,16338445
+2018,Kerala,Hacking,617,458,159,3750536
+2018,Kerala,Cyber Bullying,471,263,208,16982236
+2018,Kerala,Ransomware,252,163,89,5532163
+2018,Kerala,Social Media Fraud,1068,393,675,27530609
+2018,Kerala,Data Theft,566,252,314,6386214
+2018,Bihar,Online Financial Fraud,1438,725,713,13454584
+2018,Bihar,Phishing,1170,622,548,48442249
+2018,Bihar,Identity Theft,815,314,501,27974977
+2018,Bihar,Hacking,617,392,225,14996910
+2018,Bihar,Cyber Bullying,388,142,246,11274129
+2018,Bihar,Ransomware,273,213,60,1861304
+2018,Bihar,Social Media Fraud,926,449,477,42257558
+2018,Bihar,Data Theft,411,316,95,17544113
+2018,Madhya Pradesh,Online Financial Fraud,1915,721,1194,81505932
+2018,Madhya Pradesh,Phishing,1261,744,517,58268941
+2018,Madhya Pradesh,Identity Theft,993,525,468,24850542
+2018,Madhya Pradesh,Hacking,658,517,141,12488470
+2018,Madhya Pradesh,Cyber Bullying,490,234,256,23714428
+2018,Madhya Pradesh,Ransomware,285,210,75,10503097
+2018,Madhya Pradesh,Social Media Fraud,1308,1032,276,56109223
+2018,Madhya Pradesh,Data Theft,735,299,436,29995706
+2018,Odisha,Online Financial Fraud,1462,869,593,66450050
+2018,Odisha,Phishing,1070,713,357,28603483
+2018,Odisha,Identity Theft,640,335,305,13614052
+2018,Odisha,Hacking,488,190,298,4140496
+2018,Odisha,Cyber Bullying,391,215,176,18330393
+2018,Odisha,Ransomware,223,81,142,2695746
+2018,Odisha,Social Media Fraud,723,570,153,10730541
+2018,Odisha,Data Theft,434,334,100,21254574
+2019,Delhi,Online Financial Fraud,2702,1005,1697,32186446
+2019,Delhi,Phishing,1657,725,932,50680400
+2019,Delhi,Identity Theft,1484,878,606,49223582
+2019,Delhi,Hacking,935,664,271,30668468
+2019,Delhi,Cyber Bullying,813,631,182,16792949
+2019,Delhi,Ransomware,386,174,212,9535307
+2019,Delhi,Social Media Fraud,1829,951,878,72583489
+2019,Delhi,Data Theft,891,385,506,17314834
+2019,Haryana,Online Financial Fraud,1620,1057,563,39793985
+2019,Haryana,Phishing,924,623,301,11641741
+2019,Haryana,Identity Theft,788,342,446,7745296
+2019,Haryana,Hacking,541,315,226,15076956
+2019,Haryana,Cyber Bullying,379,302,77,10188515
+2019,Haryana,Ransomware,230,124,106,1841646
+2019,Haryana,Social Media Fraud,875,396,479,29480853
+2019,Haryana,Data Theft,402,318,84,10494301
+2019,Uttar Pradesh,Online Financial Fraud,5838,3292,2546,45039509
+2019,Uttar Pradesh,Phishing,3719,2386,1333,149425950
+2019,Uttar Pradesh,Identity Theft,2297,1463,834,99989110
+2019,Uttar Pradesh,Hacking,1897,960,937,66041838
+2019,Uttar Pradesh,Cyber Bullying,1371,1072,299,29738435
+2019,Uttar Pradesh,Ransomware,765,547,218,21235867
+2019,Uttar Pradesh,Social Media Fraud,3073,1711,1362,45164745
+2019,Uttar Pradesh,Data Theft,1680,687,993,23412924
+2019,Maharashtra,Online Financial Fraud,6431,4413,2018,291073201
+2019,Maharashtra,Phishing,3752,1500,2252,180178917
+2019,Maharashtra,Identity Theft,2499,1096,1403,45256453
+2019,Maharashtra,Hacking,2187,1634,553,85784136
+2019,Maharashtra,Cyber Bullying,1645,705,940,34702456
+2019,Maharashtra,Ransomware,923,384,539,15971902
+2019,Maharashtra,Social Media Fraud,3211,1307,1904,95561884
+2019,Maharashtra,Data Theft,1973,752,1221,52581514
+2019,Karnataka,Online Financial Fraud,6189,4249,1940,257946932
+2019,Karnataka,Phishing,3651,2625,1026,57809525
+2019,Karnataka,Identity Theft,2460,1056,1404,64050538
+2019,Karnataka,Hacking,1932,885,1047,75019814
+2019,Karnataka,Cyber Bullying,1346,636,710,14658027
+2019,Karnataka,Ransomware,840,408,432,18158513
+2019,Karnataka,Social Media Fraud,2890,2003,887,135396935
+2019,Karnataka,Data Theft,1710,1093,617,75278906
+2019,Rajasthan,Online Financial Fraud,2624,1642,982,118185159
+2019,Rajasthan,Phishing,1665,1175,490,42860284
+2019,Rajasthan,Identity Theft,898,320,578,23773677
+2019,Rajasthan,Hacking,797,425,372,24362322
+2019,Rajasthan,Cyber Bullying,579,420,159,5726060
+2019,Rajasthan,Ransomware,314,221,93,13549934
+2019,Rajasthan,Social Media Fraud,1441,1070,371,64910501
+2019,Rajasthan,Data Theft,646,342,304,11023233
+2019,Gujarat,Online Financial Fraud,2691,2078,613,55189288
+2019,Gujarat,Phishing,1724,833,891,21793081
+2019,Gujarat,Identity Theft,1066,400,666,50867610
+2019,Gujarat,Hacking,886,642,244,31594606
+2019,Gujarat,Cyber Bullying,591,253,338,24549826
+2019,Gujarat,Ransomware,363,276,87,4102805
+2019,Gujarat,Social Media Fraud,1511,1082,429,23551258
+2019,Gujarat,Data Theft,730,572,158,12342031
+2019,Tamil Nadu,Online Financial Fraud,3511,1912,1599,57533225
+2019,Tamil Nadu,Phishing,2524,1760,764,55589360
+2019,Tamil Nadu,Identity Theft,1776,791,985,9224117
+2019,Tamil Nadu,Hacking,1282,1022,260,8639390
+2019,Tamil Nadu,Cyber Bullying,818,477,341,33903918
+2019,Tamil Nadu,Ransomware,471,248,223,18189271
+2019,Tamil Nadu,Social Media Fraud,1896,824,1072,26159703
+2019,Tamil Nadu,Data Theft,1047,592,455,45839386
+2019,Punjab,Online Financial Fraud,1530,1010,520,75328666
+2019,Punjab,Phishing,928,493,435,43198969
+2019,Punjab,Identity Theft,609,413,196,23724076
+2019,Punjab,Hacking,451,252,199,6325415
+2019,Punjab,Cyber Bullying,332,185,147,5984079
+2019,Punjab,Ransomware,239,181,58,9828260
+2019,Punjab,Social Media Fraud,750,355,395,12347081
+2019,Punjab,Data Theft,392,303,89,9052123
+2019,West Bengal,Online Financial Fraud,2542,1858,684,58373950
+2019,West Bengal,Phishing,1550,655,895,52337711
+2019,West Bengal,Identity Theft,1353,601,752,62620630
+2019,West Bengal,Hacking,1072,784,288,16342373
+2019,West Bengal,Cyber Bullying,599,443,156,11237845
+2019,West Bengal,Ransomware,430,297,133,4632474
+2019,West Bengal,Social Media Fraud,1652,1275,377,62407394
+2019,West Bengal,Data Theft,816,607,209,23448244
+2019,Telangana,Online Financial Fraud,4900,3524,1376,189732306
+2019,Telangana,Phishing,2778,1119,1659,43684699
+2019,Telangana,Identity Theft,2056,1187,869,64186255
+2019,Telangana,Hacking,1547,1089,458,71304198
+2019,Telangana,Cyber Bullying,1054,718,336,37426204
+2019,Telangana,Ransomware,689,299,390,28101176
+2019,Telangana,Social Media Fraud,2857,1927,930,132289670
+2019,Telangana,Data Theft,1568,797,771,52873053
+2019,Kerala,Online Financial Fraud,2103,1669,434,19392503
+2019,Kerala,Phishing,1341,997,344,23846076
+2019,Kerala,Identity Theft,1036,541,495,50866599
+2019,Kerala,Hacking,827,401,426,32797736
+2019,Kerala,Cyber Bullying,503,313,190,17419712
+2019,Kerala,Ransomware,349,125,224,5202579
+2019,Kerala,Social Media Fraud,1239,747,492,33827461
+2019,Kerala,Data Theft,551,279,272,24205160
+2019,Bihar,Online Financial Fraud,1541,814,727,73246308
+2019,Bihar,Phishing,1008,692,316,16725308
+2019,Bihar,Identity Theft,895,613,282,40146775
+2019,Bihar,Hacking,574,338,236,22998542
+2019,Bihar,Cyber Bullying,414,187,227,2576403
+2019,Bihar,Ransomware,306,204,102,10281666
+2019,Bihar,Social Media Fraud,1058,623,435,27958731
+2019,Bihar,Data Theft,529,337,192,7442540
+2019,Madhya Pradesh,Online Financial Fraud,2730,1952,778,56593889
+2019,Madhya Pradesh,Phishing,1627,672,955,79325330
+2019,Madhya Pradesh,Identity Theft,1233,943,290,24595066
+2019,Madhya Pradesh,Hacking,771,343,428,6977598
+2019,Madhya Pradesh,Cyber Bullying,541,206,335,26802242
+2019,Madhya Pradesh,Ransomware,319,130,189,13470239
+2019,Madhya Pradesh,Social Media Fraud,1377,961,416,45979462
+2019,Madhya Pradesh,Data Theft,817,520,297,23280929
+2019,Odisha,Online Financial Fraud,1734,956,778,35673360
+2019,Odisha,Phishing,1049,447,602,42847168
+2019,Odisha,Identity Theft,681,285,396,10954464
+2019,Odisha,Hacking,629,313,316,22563641
+2019,Odisha,Cyber Bullying,451,173,278,17781170
+2019,Odisha,Ransomware,230,102,128,8280130
+2019,Odisha,Social Media Fraud,1007,486,521,30811703
+2019,Odisha,Data Theft,458,274,184,15106576
+2020,Delhi,Online Financial Fraud,3426,2160,1266,37955251
+2020,Delhi,Phishing,2280,1490,790,81433541
+2020,Delhi,Identity Theft,1301,716,585,30451961
+2020,Delhi,Hacking,1016,457,559,25240811
+2020,Delhi,Cyber Bullying,889,405,484,37639145
+2020,Delhi,Ransomware,504,348,156,13237569
+2020,Delhi,Social Media Fraud,1823,1146,677,85241068
+2020,Delhi,Data Theft,992,583,409,31833144
+2020,Haryana,Online Financial Fraud,1875,716,1159,52886127
+2020,Haryana,Phishing,1131,864,267,30772017
+2020,Haryana,Identity Theft,780,610,170,19715233
+2020,Haryana,Hacking,553,247,306,5133741
+2020,Haryana,Cyber Bullying,372,202,170,14737120
+2020,Haryana,Ransomware,280,102,178,8581784
+2020,Haryana,Social Media Fraud,862,666,196,10802088
+2020,Haryana,Data Theft,545,270,275,18459291
+2020,Uttar Pradesh,Online Financial Fraud,5740,3971,1769,88284418
+2020,Uttar Pradesh,Phishing,4298,2471,1827,167725975
+2020,Uttar Pradesh,Identity Theft,2931,2343,588,44192313
+2020,Uttar Pradesh,Hacking,1931,893,1038,32497204
+2020,Uttar Pradesh,Cyber Bullying,1510,1203,307,74839396
+2020,Uttar Pradesh,Ransomware,891,568,323,38935518
+2020,Uttar Pradesh,Social Media Fraud,3663,1618,2045,105437175
+2020,Uttar Pradesh,Data Theft,1945,946,999,48219286
+2020,Maharashtra,Online Financial Fraud,8021,6362,1659,367159722
+2020,Maharashtra,Phishing,4958,2335,2623,96374860
+2020,Maharashtra,Identity Theft,3195,1924,1271,88653667
+2020,Maharashtra,Hacking,2550,1361,1189,98717734
+2020,Maharashtra,Cyber Bullying,1662,829,833,17825229
+2020,Maharashtra,Ransomware,952,697,255,23878735
+2020,Maharashtra,Social Media Fraud,3536,2445,1091,105829476
+2020,Maharashtra,Data Theft,1798,885,913,23311184
+2020,Karnataka,Online Financial Fraud,6750,3197,3553,53477584
+2020,Karnataka,Phishing,3631,2221,1410,21704504
+2020,Karnataka,Identity Theft,3205,1345,1860,103507029
+2020,Karnataka,Hacking,2219,1218,1001,18264303
+2020,Karnataka,Cyber Bullying,1758,1321,437,9661528
+2020,Karnataka,Ransomware,874,661,213,25981583
+2020,Karnataka,Social Media Fraud,3174,1400,1774,110135835
+2020,Karnataka,Data Theft,2065,1279,786,98896313
+2020,Rajasthan,Online Financial Fraud,2574,1248,1326,68147887
+2020,Rajasthan,Phishing,1606,724,882,11351764
+2020,Rajasthan,Identity Theft,1109,743,366,6465138
+2020,Rajasthan,Hacking,886,566,320,28766811
+2020,Rajasthan,Cyber Bullying,698,498,200,25844679
+2020,Rajasthan,Ransomware,340,191,149,10932111
+2020,Rajasthan,Social Media Fraud,1310,483,827,19730649
+2020,Rajasthan,Data Theft,763,409,354,9880860
+2020,Gujarat,Online Financial Fraud,3234,2479,755,45472220
+2020,Gujarat,Phishing,2163,774,1389,100846222
+2020,Gujarat,Identity Theft,1506,535,971,59239817
+2020,Gujarat,Hacking,1177,891,286,57298663
+2020,Gujarat,Cyber Bullying,748,288,460,32343904
+2020,Gujarat,Ransomware,457,286,171,10865820
+2020,Gujarat,Social Media Fraud,1656,694,962,63407662
+2020,Gujarat,Data Theft,771,523,248,33310306
+2020,Tamil Nadu,Online Financial Fraud,4019,2328,1691,76560512
+2020,Tamil Nadu,Phishing,3005,2043,962,64921477
+2020,Tamil Nadu,Identity Theft,1646,738,908,42592723
+2020,Tamil Nadu,Hacking,1607,1093,514,23600351
+2020,Tamil Nadu,Cyber Bullying,1122,583,539,48613453
+2020,Tamil Nadu,Ransomware,560,351,209,26152096
+2020,Tamil Nadu,Social Media Fraud,2067,1367,700,102169883
+2020,Tamil Nadu,Data Theft,1088,424,664,38448596
+2020,Punjab,Online Financial Fraud,1578,602,976,41641451
+2020,Punjab,Phishing,1159,554,605,23269369
+2020,Punjab,Identity Theft,823,480,343,35325578
+2020,Punjab,Hacking,571,444,127,19577166
+2020,Punjab,Cyber Bullying,366,273,93,9888197
+2020,Punjab,Ransomware,221,92,129,7942524
+2020,Punjab,Social Media Fraud,788,377,411,8896867
+2020,Punjab,Data Theft,488,261,227,13900406
+2020,West Bengal,Online Financial Fraud,2925,1065,1860,95493571
+2020,West Bengal,Phishing,1958,1259,699,19364646
+2020,West Bengal,Identity Theft,1203,555,648,30730189
+2020,West Bengal,Hacking,1061,758,303,23344858
+2020,West Bengal,Cyber Bullying,790,487,303,4726105
+2020,West Bengal,Ransomware,471,237,234,11284032
+2020,West Bengal,Social Media Fraud,1516,1064,452,71870817
+2020,West Bengal,Data Theft,804,498,306,31655878
+2020,Telangana,Online Financial Fraud,4825,3398,1427,161425090
+2020,Telangana,Phishing,3784,2994,790,26130696
+2020,Telangana,Identity Theft,2283,1360,923,26490666
+2020,Telangana,Hacking,1716,1363,353,9833315
+2020,Telangana,Cyber Bullying,1271,926,345,24880532
+2020,Telangana,Ransomware,769,607,162,20278112
+2020,Telangana,Social Media Fraud,2523,941,1582,119952870
+2020,Telangana,Data Theft,1438,829,609,13059311
+2020,Kerala,Online Financial Fraud,2340,1798,542,64604088
+2020,Kerala,Phishing,1776,828,948,49203255
+2020,Kerala,Identity Theft,1194,658,536,20986856
+2020,Kerala,Hacking,927,487,440,26774122
+2020,Kerala,Cyber Bullying,684,296,388,12697111
+2020,Kerala,Ransomware,308,162,146,4314542
+2020,Kerala,Social Media Fraud,1388,599,789,49088804
+2020,Kerala,Data Theft,667,340,327,13806052
+2020,Bihar,Online Financial Fraud,2158,1208,950,45875736
+2020,Bihar,Phishing,1456,884,572,21290195
+2020,Bihar,Identity Theft,1021,514,507,6895907
+2020,Bihar,Hacking,708,287,421,11137540
+2020,Bihar,Cyber Bullying,544,222,322,22473994
+2020,Bihar,Ransomware,343,213,130,12679394
+2020,Bihar,Social Media Fraud,1186,944,242,24157897
+2020,Bihar,Data Theft,546,318,228,15831947
+2020,Madhya Pradesh,Online Financial Fraud,2496,1562,934,14066490
+2020,Madhya Pradesh,Phishing,2026,950,1076,13736704
+2020,Madhya Pradesh,Identity Theft,1097,502,595,19006378
+2020,Madhya Pradesh,Hacking,831,395,436,11370056
+2020,Madhya Pradesh,Cyber Bullying,665,348,317,13469806
+2020,Madhya Pradesh,Ransomware,393,153,240,2410749
+2020,Madhya Pradesh,Social Media Fraud,1384,955,429,68627632
+2020,Madhya Pradesh,Data Theft,935,539,396,27051488
+2020,Odisha,Online Financial Fraud,1739,1214,525,68541034
+2020,Odisha,Phishing,1321,994,327,32424891
+2020,Odisha,Identity Theft,895,638,257,16898211
+2020,Odisha,Hacking,727,285,442,36162516
+2020,Odisha,Cyber Bullying,497,194,303,17161576
+2020,Odisha,Ransomware,237,165,72,9708712
+2020,Odisha,Social Media Fraud,1044,767,277,9818556
+2020,Odisha,Data Theft,515,276,239,3558963
+2021,Delhi,Online Financial Fraud,3689,1731,1958,83640975
+2021,Delhi,Phishing,2381,1775,606,40870683
+2021,Delhi,Identity Theft,1885,1021,864,37231289
+2021,Delhi,Hacking,1312,705,607,21755261
+2021,Delhi,Cyber Bullying,937,391,546,19524126
+2021,Delhi,Ransomware,573,307,266,24109580
+2021,Delhi,Social Media Fraud,1910,1502,408,76996857
+2021,Delhi,Data Theft,1281,931,350,14596580
+2021,Haryana,Online Financial Fraud,1993,849,1144,83347720
+2021,Haryana,Phishing,1318,617,701,61724515
+2021,Haryana,Identity Theft,787,475,312,29470651
+2021,Haryana,Hacking,600,371,229,25029332
+2021,Haryana,Cyber Bullying,430,249,181,7153081
+2021,Haryana,Ransomware,311,125,186,14669034
+2021,Haryana,Social Media Fraud,1216,527,689,23769109
+2021,Haryana,Data Theft,608,409,199,15151068
+2021,Uttar Pradesh,Online Financial Fraud,5975,2371,3604,298686904
+2021,Uttar Pradesh,Phishing,4272,3172,1100,114091963
+2021,Uttar Pradesh,Identity Theft,3377,1315,2062,34211926
+2021,Uttar Pradesh,Hacking,2632,2043,589,50435134
+2021,Uttar Pradesh,Cyber Bullying,1593,881,712,37797550
+2021,Uttar Pradesh,Ransomware,906,683,223,14857350
+2021,Uttar Pradesh,Social Media Fraud,3889,1478,2411,26226676
+2021,Uttar Pradesh,Data Theft,2090,1050,1040,72095955
+2021,Maharashtra,Online Financial Fraud,6947,5400,1547,268731850
+2021,Maharashtra,Phishing,5722,2354,3368,111048247
+2021,Maharashtra,Identity Theft,3419,2023,1396,62769700
+2021,Maharashtra,Hacking,2404,1240,1164,39557144
+2021,Maharashtra,Cyber Bullying,1910,837,1073,32059993
+2021,Maharashtra,Ransomware,1231,645,586,25287513
+2021,Maharashtra,Social Media Fraud,4395,3064,1331,96905610
+2021,Maharashtra,Data Theft,2435,1910,525,69370971
+2021,Karnataka,Online Financial Fraud,8182,5785,2397,62529631
+2021,Karnataka,Phishing,4635,3078,1557,228978437
+2021,Karnataka,Identity Theft,3238,1268,1970,98080356
+2021,Karnataka,Hacking,2264,1558,706,63042132
+2021,Karnataka,Cyber Bullying,1943,1440,503,64707069
+2021,Karnataka,Ransomware,1129,778,351,48445926
+2021,Karnataka,Social Media Fraud,4451,1630,2821,133657135
+2021,Karnataka,Data Theft,1999,1473,526,68321613
+2021,Rajasthan,Online Financial Fraud,2844,1236,1608,57608243
+2021,Rajasthan,Phishing,2010,888,1122,18514577
+2021,Rajasthan,Identity Theft,1464,1015,449,20482490
+2021,Rajasthan,Hacking,956,752,204,35246096
+2021,Rajasthan,Cyber Bullying,752,367,385,13882394
+2021,Rajasthan,Ransomware,376,254,122,2610524
+2021,Rajasthan,Social Media Fraud,1364,925,439,65061871
+2021,Rajasthan,Data Theft,941,529,412,25286586
+2021,Gujarat,Online Financial Fraud,3267,1620,1647,93034815
+2021,Gujarat,Phishing,2120,1312,808,96280655
+2021,Gujarat,Identity Theft,1721,663,1058,38396811
+2021,Gujarat,Hacking,1054,535,519,18904845
+2021,Gujarat,Cyber Bullying,751,521,230,20527078
+2021,Gujarat,Ransomware,562,204,358,4503873
+2021,Gujarat,Social Media Fraud,1778,686,1092,29910995
+2021,Gujarat,Data Theft,1145,508,637,15933016
+2021,Tamil Nadu,Online Financial Fraud,4681,2687,1994,145671425
+2021,Tamil Nadu,Phishing,2867,2070,797,32213969
+2021,Tamil Nadu,Identity Theft,2016,1331,685,88846409
+2021,Tamil Nadu,Hacking,1540,932,608,12491398
+2021,Tamil Nadu,Cyber Bullying,1031,392,639,38925033
+2021,Tamil Nadu,Ransomware,643,434,209,5136234
+2021,Tamil Nadu,Social Media Fraud,2793,2027,766,25142009
+2021,Tamil Nadu,Data Theft,1177,441,736,51097522
+2021,Punjab,Online Financial Fraud,1724,1028,696,41688025
+2021,Punjab,Phishing,1325,755,570,36476902
+2021,Punjab,Identity Theft,966,403,563,40940700
+2021,Punjab,Hacking,567,320,247,25449833
+2021,Punjab,Cyber Bullying,491,323,168,8272995
+2021,Punjab,Ransomware,274,141,133,7799394
+2021,Punjab,Social Media Fraud,1018,506,512,19084066
+2021,Punjab,Data Theft,520,267,253,6108630
+2021,West Bengal,Online Financial Fraud,3934,2442,1492,43354210
+2021,West Bengal,Phishing,2434,1780,654,38187282
+2021,West Bengal,Identity Theft,1425,504,921,10154927
+2021,West Bengal,Hacking,1336,1061,275,9378204
+2021,West Bengal,Cyber Bullying,950,363,587,30063678
+2021,West Bengal,Ransomware,571,292,279,3135967
+2021,West Bengal,Social Media Fraud,2002,1593,409,33218753
+2021,West Bengal,Data Theft,962,390,572,28847015
+2021,Telangana,Online Financial Fraud,5998,4237,1761,233252007
+2021,Telangana,Phishing,4235,3017,1218,68297924
+2021,Telangana,Identity Theft,2667,1290,1377,52914192
+2021,Telangana,Hacking,2304,1513,791,112565534
+2021,Telangana,Cyber Bullying,1421,841,580,38253595
+2021,Telangana,Ransomware,771,351,420,22161343
+2021,Telangana,Social Media Fraud,2790,2145,645,29498574
+2021,Telangana,Data Theft,1590,1104,486,14885666
+2021,Kerala,Online Financial Fraud,3031,2050,981,24514541
+2021,Kerala,Phishing,1860,1179,681,72690147
+2021,Kerala,Identity Theft,1337,900,437,41952296
+2021,Kerala,Hacking,896,594,302,43065094
+2021,Kerala,Cyber Bullying,694,450,244,17121508
+2021,Kerala,Ransomware,437,349,88,5339056
+2021,Kerala,Social Media Fraud,1355,803,552,36126864
+2021,Kerala,Data Theft,829,308,521,19226533
+2021,Bihar,Online Financial Fraud,2347,1439,908,81159326
+2021,Bihar,Phishing,1586,1012,574,64329654
+2021,Bihar,Identity Theft,1069,632,437,34506079
+2021,Bihar,Hacking,705,333,372,20256758
+2021,Bihar,Cyber Bullying,636,416,220,5767479
+2021,Bihar,Ransomware,353,158,195,13424853
+2021,Bihar,Social Media Fraud,1383,853,530,43718452
+2021,Bihar,Data Theft,653,359,294,28656823
+2021,Madhya Pradesh,Online Financial Fraud,3332,1945,1387,71872763
+2021,Madhya Pradesh,Phishing,1756,727,1029,24032850
+2021,Madhya Pradesh,Identity Theft,1351,1046,305,37465800
+2021,Madhya Pradesh,Hacking,1006,399,607,20345091
+2021,Madhya Pradesh,Cyber Bullying,854,446,408,33957398
+2021,Madhya Pradesh,Ransomware,510,203,307,16518741
+2021,Madhya Pradesh,Social Media Fraud,1954,1037,917,14249513
+2021,Madhya Pradesh,Data Theft,1055,788,267,30063665
+2021,Odisha,Online Financial Fraud,2114,941,1173,88524350
+2021,Odisha,Phishing,1352,493,859,48314629
+2021,Odisha,Identity Theft,1063,768,295,18574773
+2021,Odisha,Hacking,631,487,144,29762896
+2021,Odisha,Cyber Bullying,525,335,190,13553926
+2021,Odisha,Ransomware,304,122,182,2843579
+2021,Odisha,Social Media Fraud,1053,764,289,12175263
+2021,Odisha,Data Theft,573,342,231,8412158
+2022,Delhi,Online Financial Fraud,3806,2296,1510,82073334
+2022,Delhi,Phishing,2856,2171,685,33685637
+2022,Delhi,Identity Theft,2141,1618,523,90583443
+2022,Delhi,Hacking,1540,968,572,51997437
+2022,Delhi,Cyber Bullying,1119,399,720,53839751
+2022,Delhi,Ransomware,651,456,195,14307471
+2022,Delhi,Social Media Fraud,1988,1151,837,55313228
+2022,Delhi,Data Theft,1246,626,620,20237748
+2022,Haryana,Online Financial Fraud,2253,1169,1084,109601543
+2022,Haryana,Phishing,1310,646,664,23878969
+2022,Haryana,Identity Theft,1018,585,433,34579750
+2022,Haryana,Hacking,887,424,463,32086977
+2022,Haryana,Cyber Bullying,479,224,255,12390478
+2022,Haryana,Ransomware,288,180,108,10230905
+2022,Haryana,Social Media Fraud,1320,768,552,42474313
+2022,Haryana,Data Theft,649,239,410,6164093
+2022,Uttar Pradesh,Online Financial Fraud,7878,6286,1592,44992406
+2022,Uttar Pradesh,Phishing,4977,3423,1554,210053624
+2022,Uttar Pradesh,Identity Theft,3433,2159,1274,124798553
+2022,Uttar Pradesh,Hacking,2918,1181,1737,136206984
+2022,Uttar Pradesh,Cyber Bullying,1614,1172,442,13643657
+2022,Uttar Pradesh,Ransomware,1025,360,665,25662465
+2022,Uttar Pradesh,Social Media Fraud,3934,1670,2264,99526491
+2022,Uttar Pradesh,Data Theft,2192,1524,668,99058373
+2022,Maharashtra,Online Financial Fraud,9349,3795,5554,171017384
+2022,Maharashtra,Phishing,6531,2546,3985,152227896
+2022,Maharashtra,Identity Theft,4557,3544,1013,107108379
+2022,Maharashtra,Hacking,3286,1825,1461,127844209
+2022,Maharashtra,Cyber Bullying,1920,796,1124,62666776
+2022,Maharashtra,Ransomware,1233,801,432,25652604
+2022,Maharashtra,Social Media Fraud,5487,3943,1544,149124045
+2022,Maharashtra,Data Theft,2901,1369,1532,79028142
+2022,Karnataka,Online Financial Fraud,7486,5520,1966,314696787
+2022,Karnataka,Phishing,5997,4466,1531,288946445
+2022,Karnataka,Identity Theft,3403,2617,786,104487732
+2022,Karnataka,Hacking,2814,1694,1120,57453736
+2022,Karnataka,Cyber Bullying,1927,883,1044,16782743
+2022,Karnataka,Ransomware,1233,924,309,41128982
+2022,Karnataka,Social Media Fraud,4557,2473,2084,118017519
+2022,Karnataka,Data Theft,2254,1623,631,31391983
+2022,Rajasthan,Online Financial Fraud,3507,2426,1081,108257957
+2022,Rajasthan,Phishing,2373,1141,1232,106008494
+2022,Rajasthan,Identity Theft,1584,1123,461,55291241
+2022,Rajasthan,Hacking,1272,1013,259,30410121
+2022,Rajasthan,Cyber Bullying,900,616,284,22841241
+2022,Rajasthan,Ransomware,557,293,264,16958403
+2022,Rajasthan,Social Media Fraud,1597,721,876,68401630
+2022,Rajasthan,Data Theft,957,504,453,15378172
+2022,Gujarat,Online Financial Fraud,3754,2675,1079,169990074
+2022,Gujarat,Phishing,2131,1297,834,55464179
+2022,Gujarat,Identity Theft,1751,965,786,40166218
+2022,Gujarat,Hacking,1306,799,507,35972783
+2022,Gujarat,Cyber Bullying,933,669,264,35971030
+2022,Gujarat,Ransomware,537,381,156,23313468
+2022,Gujarat,Social Media Fraud,1855,1135,720,33091418
+2022,Gujarat,Data Theft,1210,553,657,42607921
+2022,Tamil Nadu,Online Financial Fraud,4795,2781,2014,228669191
+2022,Tamil Nadu,Phishing,3244,2413,831,160294169
+2022,Tamil Nadu,Identity Theft,2590,1099,1491,108481165
+2022,Tamil Nadu,Hacking,1557,820,737,68792933
+2022,Tamil Nadu,Cyber Bullying,1367,806,561,30694455
+2022,Tamil Nadu,Ransomware,849,568,281,22140425
+2022,Tamil Nadu,Social Media Fraud,3181,1442,1739,40295692
+2022,Tamil Nadu,Data Theft,1619,1274,345,26108877
+2022,Punjab,Online Financial Fraud,1958,808,1150,85614254
+2022,Punjab,Phishing,1263,728,535,62631237
+2022,Punjab,Identity Theft,813,488,325,22807094
+2022,Punjab,Hacking,809,412,397,18983477
+2022,Punjab,Cyber Bullying,476,325,151,19188464
+2022,Punjab,Ransomware,282,148,134,12740964
+2022,Punjab,Social Media Fraud,990,479,511,29677133
+2022,Punjab,Data Theft,603,284,319,15498117
+2022,West Bengal,Online Financial Fraud,3617,2127,1490,133110361
+2022,West Bengal,Phishing,2658,1041,1617,114289714
+2022,West Bengal,Identity Theft,1624,1127,497,34470098
+2022,West Bengal,Hacking,1518,672,846,20340888
+2022,West Bengal,Cyber Bullying,998,364,634,15108103
+2022,West Bengal,Ransomware,640,465,175,5526618
+2022,West Bengal,Social Media Fraud,2451,1737,714,108176829
+2022,West Bengal,Data Theft,1271,830,441,36387707
+2022,Telangana,Online Financial Fraud,6889,5260,1629,65607323
+2022,Telangana,Phishing,4045,1547,2498,192203161
+2022,Telangana,Identity Theft,2915,1906,1009,124908924
+2022,Telangana,Hacking,2645,1118,1527,108386987
+2022,Telangana,Cyber Bullying,1838,683,1155,71560830
+2022,Telangana,Ransomware,945,606,339,26584899
+2022,Telangana,Social Media Fraud,3361,1380,1981,34492684
+2022,Telangana,Data Theft,1741,1109,632,36236283
+2022,Kerala,Online Financial Fraud,2798,1850,948,100471228
+2022,Kerala,Phishing,2011,1549,462,44933060
+2022,Kerala,Identity Theft,1514,581,933,57974692
+2022,Kerala,Hacking,1227,896,331,38141187
+2022,Kerala,Cyber Bullying,793,403,390,28212430
+2022,Kerala,Ransomware,495,395,100,13444611
+2022,Kerala,Social Media Fraud,1460,902,558,15119886
+2022,Kerala,Data Theft,847,421,426,32098203
+2022,Bihar,Online Financial Fraud,2342,994,1348,16448781
+2022,Bihar,Phishing,1870,1238,632,12711495
+2022,Bihar,Identity Theft,999,600,399,17696334
+2022,Bihar,Hacking,932,508,424,43383728
+2022,Bihar,Cyber Bullying,605,396,209,4496628
+2022,Bihar,Ransomware,441,348,93,16871936
+2022,Bihar,Social Media Fraud,1408,632,776,58521035
+2022,Bihar,Data Theft,831,373,458,21028195
+2022,Madhya Pradesh,Online Financial Fraud,3489,2518,971,124812034
+2022,Madhya Pradesh,Phishing,2392,1536,856,41073399
+2022,Madhya Pradesh,Identity Theft,1526,565,961,61669247
+2022,Madhya Pradesh,Hacking,1210,662,548,19409648
+2022,Madhya Pradesh,Cyber Bullying,805,494,311,12449232
+2022,Madhya Pradesh,Ransomware,460,319,141,10092917
+2022,Madhya Pradesh,Social Media Fraud,1871,1017,854,77977698
+2022,Madhya Pradesh,Data Theft,1001,691,310,47326797
+2022,Odisha,Online Financial Fraud,2466,1342,1124,95312225
+2022,Odisha,Phishing,1509,809,700,43214353
+2022,Odisha,Identity Theft,1000,396,604,23668340
+2022,Odisha,Hacking,730,390,340,21945272
+2022,Odisha,Cyber Bullying,664,243,421,21889177
+2022,Odisha,Ransomware,348,124,224,5647924
+2022,Odisha,Social Media Fraud,1145,512,633,19872231
+2022,Odisha,Data Theft,684,402,282,3450472
+2023,Delhi,Online Financial Fraud,4299,1685,2614,127832067
+2023,Delhi,Phishing,2950,1760,1190,44197043
+2023,Delhi,Identity Theft,1845,1427,418,18217281
+2023,Delhi,Hacking,1487,618,869,73097118
+2023,Delhi,Cyber Bullying,1238,773,465,61158956
+2023,Delhi,Ransomware,629,495,134,8919592
+2023,Delhi,Social Media Fraud,2729,1471,1258,60796202
+2023,Delhi,Data Theft,1621,676,945,80836199
+2023,Haryana,Online Financial Fraud,2433,1561,872,118136268
+2023,Haryana,Phishing,1423,1089,334,43474802
+2023,Haryana,Identity Theft,1206,503,703,34976935
+2023,Haryana,Hacking,929,515,414,11124155
+2023,Haryana,Cyber Bullying,582,427,155,3812795
+2023,Haryana,Ransomware,402,321,81,2145367
+2023,Haryana,Social Media Fraud,1247,814,433,9601385
+2023,Haryana,Data Theft,778,511,267,24481003
+2023,Uttar Pradesh,Online Financial Fraud,8162,5417,2745,259088400
+2023,Uttar Pradesh,Phishing,5044,3043,2001,225395300
+2023,Uttar Pradesh,Identity Theft,4019,2259,1760,78255092
+2023,Uttar Pradesh,Hacking,2607,1199,1408,14347373
+2023,Uttar Pradesh,Cyber Bullying,2437,1096,1341,101548370
+2023,Uttar Pradesh,Ransomware,1149,548,601,27372028
+2023,Uttar Pradesh,Social Media Fraud,4432,3143,1289,213162373
+2023,Uttar Pradesh,Data Theft,2839,1189,1650,113420861
+2023,Maharashtra,Online Financial Fraud,9035,6875,2160,255731481
+2023,Maharashtra,Phishing,6244,2626,3618,34538117
+2023,Maharashtra,Identity Theft,4202,3199,1003,171764307
+2023,Maharashtra,Hacking,4034,1594,2440,127668207
+2023,Maharashtra,Cyber Bullying,2341,1391,950,45463319
+2023,Maharashtra,Ransomware,1416,861,555,18761033
+2023,Maharashtra,Social Media Fraud,5504,3538,1966,59268135
+2023,Maharashtra,Data Theft,3422,1976,1446,143309112
+2023,Karnataka,Online Financial Fraud,9734,6516,3218,362356836
+2023,Karnataka,Phishing,6728,4212,2516,117873024
+2023,Karnataka,Identity Theft,3683,2293,1390,29411981
+2023,Karnataka,Hacking,3003,1133,1870,89188924
+2023,Karnataka,Cyber Bullying,2089,1304,785,84790276
+2023,Karnataka,Ransomware,1530,748,782,45445519
+2023,Karnataka,Social Media Fraud,5214,2934,2280,179779372
+2023,Karnataka,Data Theft,2548,2014,534,23985832
+2023,Rajasthan,Online Financial Fraud,4089,2524,1565,65499497
+2023,Rajasthan,Phishing,2597,1007,1590,103487340
+2023,Rajasthan,Identity Theft,1720,687,1033,14753730
+2023,Rajasthan,Hacking,1400,674,726,63026016
+2023,Rajasthan,Cyber Bullying,1003,666,337,17589884
+2023,Rajasthan,Ransomware,593,460,133,5408274
+2023,Rajasthan,Social Media Fraud,1940,883,1057,44030736
+2023,Rajasthan,Data Theft,1197,674,523,36727404
+2023,Gujarat,Online Financial Fraud,4016,1660,2356,68320249
+2023,Gujarat,Phishing,3063,1902,1161,67415068
+2023,Gujarat,Identity Theft,2080,788,1292,34164205
+2023,Gujarat,Hacking,1368,1085,283,50307428
+2023,Gujarat,Cyber Bullying,1100,387,713,14623345
+2023,Gujarat,Ransomware,663,345,318,30890905
+2023,Gujarat,Social Media Fraud,2525,1392,1133,97788639
+2023,Gujarat,Data Theft,1458,812,646,49446123
+2023,Tamil Nadu,Online Financial Fraud,6583,3040,3543,295544483
+2023,Tamil Nadu,Phishing,3342,2144,1198,134441030
+2023,Tamil Nadu,Identity Theft,2722,1559,1163,89228846
+2023,Tamil Nadu,Hacking,1833,819,1014,31427647
+2023,Tamil Nadu,Cyber Bullying,1505,826,679,24082126
+2023,Tamil Nadu,Ransomware,978,506,472,24519855
+2023,Tamil Nadu,Social Media Fraud,3129,1351,1778,118661741
+2023,Tamil Nadu,Data Theft,1727,617,1110,83553324
+2023,Punjab,Online Financial Fraud,2619,1769,850,115521822
+2023,Punjab,Phishing,1744,875,869,56668037
+2023,Punjab,Identity Theft,1111,522,589,16651502
+2023,Punjab,Hacking,740,478,262,29704602
+2023,Punjab,Cyber Bullying,644,317,327,9168430
+2023,Punjab,Ransomware,353,210,143,16364699
+2023,Punjab,Social Media Fraud,1463,1115,348,63292024
+2023,Punjab,Data Theft,817,457,360,5830363
+2023,West Bengal,Online Financial Fraud,3954,2078,1876,65620264
+2023,West Bengal,Phishing,2646,2061,585,36498610
+2023,West Bengal,Identity Theft,2313,1601,712,78277830
+2023,West Bengal,Hacking,1665,831,834,56758545
+2023,West Bengal,Cyber Bullying,1023,789,234,19008056
+2023,West Bengal,Ransomware,628,420,208,21691240
+2023,West Bengal,Social Media Fraud,2449,1554,895,29821933
+2023,West Bengal,Data Theft,1426,672,754,24637884
+2023,Telangana,Online Financial Fraud,6689,3341,3348,133153225
+2023,Telangana,Phishing,4771,2078,2693,65292752
+2023,Telangana,Identity Theft,3391,1383,2008,122077238
+2023,Telangana,Hacking,2952,1600,1352,134462829
+2023,Telangana,Cyber Bullying,1636,604,1032,61287176
+2023,Telangana,Ransomware,1203,877,326,9090825
+2023,Telangana,Social Media Fraud,4434,2303,2131,82694957
+2023,Telangana,Data Theft,2014,1607,407,15839831
+2023,Kerala,Online Financial Fraud,3795,2420,1375,144508362
+2023,Kerala,Phishing,2389,1759,630,31703566
+2023,Kerala,Identity Theft,1322,818,504,27661050
+2023,Kerala,Hacking,1073,465,608,21383515
+2023,Kerala,Cyber Bullying,752,282,470,34758328
+2023,Kerala,Ransomware,489,387,102,23665896
+2023,Kerala,Social Media Fraud,1696,1139,557,54333429
+2023,Kerala,Data Theft,1096,431,665,14779783
+2023,Bihar,Online Financial Fraud,2552,1586,966,126060119
+2023,Bihar,Phishing,1998,1338,660,98514041
+2023,Bihar,Identity Theft,1386,510,876,61005139
+2023,Bihar,Hacking,981,345,636,27296852
+2023,Bihar,Cyber Bullying,826,384,442,22399544
+2023,Bihar,Ransomware,395,148,247,3406686
+2023,Bihar,Social Media Fraud,1717,1268,449,19656984
+2023,Bihar,Data Theft,821,359,462,5097186
+2023,Madhya Pradesh,Online Financial Fraud,4051,2693,1358,138359825
+2023,Madhya Pradesh,Phishing,2504,1501,1003,23123109
+2023,Madhya Pradesh,Identity Theft,1608,1237,371,63142700
+2023,Madhya Pradesh,Hacking,1572,1198,374,53798033
+2023,Madhya Pradesh,Cyber Bullying,1124,604,520,5802909
+2023,Madhya Pradesh,Ransomware,519,207,312,4821979
+2023,Madhya Pradesh,Social Media Fraud,2095,1394,701,85013416
+2023,Madhya Pradesh,Data Theft,1228,510,718,47469042
+2023,Odisha,Online Financial Fraud,2542,904,1638,44806532
+2023,Odisha,Phishing,1640,776,864,68116017
+2023,Odisha,Identity Theft,1289,854,435,14507989
+2023,Odisha,Hacking,1016,665,351,13987979
+2023,Odisha,Cyber Bullying,694,393,301,17190902
+2023,Odisha,Ransomware,352,205,147,3342919
+2023,Odisha,Social Media Fraud,1314,538,776,62986422
+2023,Odisha,Data Theft,746,380,366,14542245
+2024,Delhi,Online Financial Fraud,6053,3651,2402,280630369
+2024,Delhi,Phishing,3303,1326,1977,99188529
+2024,Delhi,Identity Theft,2320,1649,671,103411803
+2024,Delhi,Hacking,1876,1476,400,56065357
+2024,Delhi,Cyber Bullying,1258,717,541,8402135
+2024,Delhi,Ransomware,885,350,535,16720908
+2024,Delhi,Social Media Fraud,3032,1119,1913,25981997
+2024,Delhi,Data Theft,1717,656,1061,45446807
+2024,Haryana,Online Financial Fraud,2715,1228,1487,36639061
+2024,Haryana,Phishing,2001,1557,444,22627484
+2024,Haryana,Identity Theft,1461,902,559,49490963
+2024,Haryana,Hacking,1061,707,354,44446881
+2024,Haryana,Cyber Bullying,709,418,291,13876700
+2024,Haryana,Ransomware,377,244,133,2455193
+2024,Haryana,Social Media Fraud,1463,574,889,19871522
+2024,Haryana,Data Theft,891,563,328,21337196
+2024,Uttar Pradesh,Online Financial Fraud,8431,4595,3836,175984640
+2024,Uttar Pradesh,Phishing,6661,4066,2595,180649380
+2024,Uttar Pradesh,Identity Theft,4308,3381,927,168155197
+2024,Uttar Pradesh,Hacking,3361,1901,1460,20809831
+2024,Uttar Pradesh,Cyber Bullying,2722,1343,1379,44959978
+2024,Uttar Pradesh,Ransomware,1657,1115,542,11816679
+2024,Uttar Pradesh,Social Media Fraud,4592,1659,2933,146865249
+2024,Uttar Pradesh,Data Theft,2513,1935,578,118515076
+2024,Maharashtra,Online Financial Fraud,11573,7261,4312,209879225
+2024,Maharashtra,Phishing,6449,4397,2052,61783802
+2024,Maharashtra,Identity Theft,4498,2204,2294,25013174
+2024,Maharashtra,Hacking,3916,2617,1299,160793708
+2024,Maharashtra,Cyber Bullying,2943,2151,792,68550119
+2024,Maharashtra,Ransomware,1891,1092,799,28434259
+2024,Maharashtra,Social Media Fraud,7115,3370,3745,43964060
+2024,Maharashtra,Data Theft,3160,1627,1533,65761924
+2024,Karnataka,Online Financial Fraud,10591,7915,2676,192281937
+2024,Karnataka,Phishing,6876,3459,3417,288653020
+2024,Karnataka,Identity Theft,4245,1683,2562,117309668
+2024,Karnataka,Hacking,3869,2739,1130,122001635
+2024,Karnataka,Cyber Bullying,2844,1497,1347,18426404
+2024,Karnataka,Ransomware,1395,512,883,27624437
+2024,Karnataka,Social Media Fraud,5774,2946,2828,174530561
+2024,Karnataka,Data Theft,3135,2053,1082,109766687
+2024,Rajasthan,Online Financial Fraud,3976,2011,1965,124574648
+2024,Rajasthan,Phishing,2812,1382,1430,55858425
+2024,Rajasthan,Identity Theft,2002,1283,719,22176726
+2024,Rajasthan,Hacking,1445,1086,359,9585776
+2024,Rajasthan,Cyber Bullying,1163,492,671,32361857
+2024,Rajasthan,Ransomware,616,218,398,28454803
+2024,Rajasthan,Social Media Fraud,2281,1777,504,40837827
+2024,Rajasthan,Data Theft,1400,1071,329,42080442
+2024,Gujarat,Online Financial Fraud,4377,2881,1496,130014464
+2024,Gujarat,Phishing,3540,1938,1602,60474224
+2024,Gujarat,Identity Theft,1928,1280,648,94153750
+2024,Gujarat,Hacking,1444,986,458,67451934
+2024,Gujarat,Cyber Bullying,1048,418,630,37872696
+2024,Gujarat,Ransomware,752,286,466,31996865
+2024,Gujarat,Social Media Fraud,2662,2018,644,118484527
+2024,Gujarat,Data Theft,1577,918,659,25747645
+2024,Tamil Nadu,Online Financial Fraud,6620,2617,4003,229370267
+2024,Tamil Nadu,Phishing,3824,2218,1606,28478050
+2024,Tamil Nadu,Identity Theft,2795,1270,1525,91959467
+2024,Tamil Nadu,Hacking,2512,943,1569,108676067
+2024,Tamil Nadu,Cyber Bullying,1831,922,909,63453640
+2024,Tamil Nadu,Ransomware,962,403,559,27695796
+2024,Tamil Nadu,Social Media Fraud,3183,2372,811,148305643
+2024,Tamil Nadu,Data Theft,2173,1310,863,65389778
+2024,Punjab,Online Financial Fraud,3096,1428,1668,26061126
+2024,Punjab,Phishing,1790,891,899,34914388
+2024,Punjab,Identity Theft,1036,640,396,17489251
+2024,Punjab,Hacking,857,315,542,18336604
+2024,Punjab,Cyber Bullying,752,377,375,26739871
+2024,Punjab,Ransomware,436,216,220,18300591
+2024,Punjab,Social Media Fraud,1572,945,627,7930206
+2024,Punjab,Data Theft,697,554,143,28021335
+2024,West Bengal,Online Financial Fraud,5777,4367,1410,34199460
+2024,West Bengal,Phishing,3610,1996,1614,146313730
+2024,West Bengal,Identity Theft,1958,939,1019,75989137
+2024,West Bengal,Hacking,1944,1222,722,36073891
+2024,West Bengal,Cyber Bullying,1204,945,259,29816515
+2024,West Bengal,Ransomware,753,450,303,17640986
+2024,West Bengal,Social Media Fraud,2853,1553,1300,120402794
+2024,West Bengal,Data Theft,1720,1323,397,52276526
+2024,Telangana,Online Financial Fraud,8265,5515,2750,353118501
+2024,Telangana,Phishing,5570,3704,1866,215769661
+2024,Telangana,Identity Theft,3985,2732,1253,57340324
+2024,Telangana,Hacking,2942,1808,1134,15038053
+2024,Telangana,Cyber Bullying,2327,1453,874,25157510
+2024,Telangana,Ransomware,1381,928,453,54029525
+2024,Telangana,Social Media Fraud,4476,3287,1189,105773435
+2024,Telangana,Data Theft,2576,902,1674,87633691
+2024,Kerala,Online Financial Fraud,4160,2517,1643,113755810
+2024,Kerala,Phishing,2774,1821,953,48581982
+2024,Kerala,Identity Theft,1999,1335,664,98865046
+2024,Kerala,Hacking,1560,1191,369,60827082
+2024,Kerala,Cyber Bullying,1008,430,578,29686420
+2024,Kerala,Ransomware,632,369,263,27852720
+2024,Kerala,Social Media Fraud,1896,988,908,52648884
+2024,Kerala,Data Theft,1147,457,690,13659362
+2024,Bihar,Online Financial Fraud,3639,2066,1573,26173540
+2024,Bihar,Phishing,1836,1033,803,22760970
+2024,Bihar,Identity Theft,1578,1117,461,24101349
+2024,Bihar,Hacking,1188,498,690,22169528
+2024,Bihar,Cyber Bullying,922,548,374,41365521
+2024,Bihar,Ransomware,454,226,228,11891552
+2024,Bihar,Social Media Fraud,1806,1442,364,18330971
+2024,Bihar,Data Theft,1096,809,287,32763756
+2024,Madhya Pradesh,Online Financial Fraud,4295,2506,1789,78001695
+2024,Madhya Pradesh,Phishing,3191,1832,1359,148901307
+2024,Madhya Pradesh,Identity Theft,2102,1222,880,77770050
+2024,Madhya Pradesh,Hacking,1578,1194,384,20987507
+2024,Madhya Pradesh,Cyber Bullying,1286,920,366,56240639
+2024,Madhya Pradesh,Ransomware,672,488,184,12636848
+2024,Madhya Pradesh,Social Media Fraud,2673,1104,1569,50298739
+2024,Madhya Pradesh,Data Theft,1329,657,672,29790558
+2024,Odisha,Online Financial Fraud,3292,1532,1760,126865952
+2024,Odisha,Phishing,1702,1182,520,69171060
+2024,Odisha,Identity Theft,1311,885,426,60543590
+2024,Odisha,Hacking,1146,602,544,30700890
+2024,Odisha,Cyber Bullying,813,391,422,33475050
+2024,Odisha,Ransomware,427,304,123,3802870
+2024,Odisha,Social Media Fraud,1426,1139,287,62923063
+2024,Odisha,Data Theft,1004,781,223,24823130
+2025,Delhi,Online Financial Fraud,5719,2336,3383,157583676
+2025,Delhi,Phishing,3638,2804,834,18845357
+2025,Delhi,Identity Theft,2455,1131,1324,34254742
+2025,Delhi,Hacking,1962,1265,697,38726041
+2025,Delhi,Cyber Bullying,1580,1185,395,50741786
+2025,Delhi,Ransomware,970,499,471,11822584
+2025,Delhi,Social Media Fraud,3179,2492,687,104848227
+2025,Delhi,Data Theft,1710,945,765,72842728
+2025,Haryana,Online Financial Fraud,3387,2039,1348,151847099
+2025,Haryana,Phishing,2204,1408,796,29841203
+2025,Haryana,Identity Theft,1279,1003,276,40862293
+2025,Haryana,Hacking,1100,676,424,8559692
+2025,Haryana,Cyber Bullying,884,395,489,36424840
+2025,Haryana,Ransomware,488,231,257,3103410
+2025,Haryana,Social Media Fraud,1941,833,1108,14229917
+2025,Haryana,Data Theft,1041,528,513,23443351
+2025,Uttar Pradesh,Online Financial Fraud,10038,7394,2644,184496720
+2025,Uttar Pradesh,Phishing,6446,3153,3293,91157597
+2025,Uttar Pradesh,Identity Theft,4620,1789,2831,56058393
+2025,Uttar Pradesh,Hacking,3707,2764,943,28091955
+2025,Uttar Pradesh,Cyber Bullying,2481,1882,599,111770688
+2025,Uttar Pradesh,Ransomware,1717,786,931,41021662
+2025,Uttar Pradesh,Social Media Fraud,5456,2225,3231,120577205
+2025,Uttar Pradesh,Data Theft,3332,1705,1627,108247033
+2025,Maharashtra,Online Financial Fraud,12110,6123,5987,491427573
+2025,Maharashtra,Phishing,9336,4620,4716,286785218
+2025,Maharashtra,Identity Theft,5418,2026,3392,206986959
+2025,Maharashtra,Hacking,4069,2203,1866,109525465
+2025,Maharashtra,Cyber Bullying,2919,1145,1774,60308249
+2025,Maharashtra,Ransomware,2197,1377,820,48693122
+2025,Maharashtra,Social Media Fraud,6113,3790,2323,55943693
+2025,Maharashtra,Data Theft,3919,2697,1222,94296394
+2025,Karnataka,Online Financial Fraud,11166,4146,7020,68280138
+2025,Karnataka,Phishing,7560,5651,1909,120830157
+2025,Karnataka,Identity Theft,5465,3595,1870,42284585
+2025,Karnataka,Hacking,3725,1859,1866,130949368
+2025,Karnataka,Cyber Bullying,2915,1983,932,128382150
+2025,Karnataka,Ransomware,1920,1529,391,74776796
+2025,Karnataka,Social Media Fraud,7224,5234,1990,273514794
+2025,Karnataka,Data Theft,3887,2995,892,102555898
+2025,Rajasthan,Online Financial Fraud,4949,2878,2071,214275192
+2025,Rajasthan,Phishing,3025,2174,851,123937141
+2025,Rajasthan,Identity Theft,2434,1124,1310,89894624
+2025,Rajasthan,Hacking,1791,1381,410,82046800
+2025,Rajasthan,Cyber Bullying,1214,741,473,15209119
+2025,Rajasthan,Ransomware,814,378,436,30617087
+2025,Rajasthan,Social Media Fraud,2845,1560,1285,41263076
+2025,Rajasthan,Data Theft,1292,950,342,36155382
+2025,Gujarat,Online Financial Fraud,4763,3203,1560,77435412
+2025,Gujarat,Phishing,3928,1921,2007,55039871
+2025,Gujarat,Identity Theft,2139,1241,898,54080746
+2025,Gujarat,Hacking,2044,1142,902,41844192
+2025,Gujarat,Cyber Bullying,1260,598,662,58908976
+2025,Gujarat,Ransomware,732,581,151,14428726
+2025,Gujarat,Social Media Fraud,2618,1209,1409,19971798
+2025,Gujarat,Data Theft,1771,1028,743,35711148
+2025,Tamil Nadu,Online Financial Fraud,7831,4963,2868,370361224
+2025,Tamil Nadu,Phishing,5525,3626,1899,230954484
+2025,Tamil Nadu,Identity Theft,3655,2087,1568,134140776
+2025,Tamil Nadu,Hacking,2283,1577,706,110228913
+2025,Tamil Nadu,Cyber Bullying,1634,1186,448,76772021
+2025,Tamil Nadu,Ransomware,1028,602,426,48062721
+2025,Tamil Nadu,Social Media Fraud,4674,1904,2770,96776058
+2025,Tamil Nadu,Data Theft,2373,1067,1306,46545631
+2025,Punjab,Online Financial Fraud,2618,1097,1521,79338037
+2025,Punjab,Phishing,2077,1333,744,83134461
+2025,Punjab,Identity Theft,1339,633,706,7633815
+2025,Punjab,Hacking,975,478,497,12693825
+2025,Punjab,Cyber Bullying,653,274,379,22838335
+2025,Punjab,Ransomware,476,367,109,19476764
+2025,Punjab,Social Media Fraud,1714,705,1009,52076859
+2025,Punjab,Data Theft,795,432,363,17936502
+2025,West Bengal,Online Financial Fraud,5645,2686,2959,202443079
+2025,West Bengal,Phishing,4134,2876,1258,137450722
+2025,West Bengal,Identity Theft,2626,955,1671,98559110
+2025,West Bengal,Hacking,2047,965,1082,40434169
+2025,West Bengal,Cyber Bullying,1631,1029,602,43084593
+2025,West Bengal,Ransomware,897,480,417,23463907
+2025,West Bengal,Social Media Fraud,2974,1629,1345,106622808
+2025,West Bengal,Data Theft,1492,1055,437,26459246
+2025,Telangana,Online Financial Fraud,10025,6408,3617,344541828
+2025,Telangana,Phishing,6378,4985,1393,177789858
+2025,Telangana,Identity Theft,4575,3053,1522,71516587
+2025,Telangana,Hacking,3110,1681,1429,54413825
+2025,Telangana,Cyber Bullying,2281,1199,1082,73388677
+2025,Telangana,Ransomware,1305,929,376,32219322
+2025,Telangana,Social Media Fraud,5551,2146,3405,145150005
+2025,Telangana,Data Theft,2447,1600,847,50082635
+2025,Kerala,Online Financial Fraud,5007,2482,2525,152068925
+2025,Kerala,Phishing,2659,1672,987,69178952
+2025,Kerala,Identity Theft,1908,842,1066,19115222
+2025,Kerala,Hacking,1368,1093,275,32221848
+2025,Kerala,Cyber Bullying,938,730,208,5533352
+2025,Kerala,Ransomware,645,433,212,29771243
+2025,Kerala,Social Media Fraud,2582,1442,1140,126130420
+2025,Kerala,Data Theft,1140,905,235,49273786
+2025,Bihar,Online Financial Fraud,4214,1958,2256,48084324
+2025,Bihar,Phishing,2546,1482,1064,72669353
+2025,Bihar,Identity Theft,1894,1191,703,35981970
+2025,Bihar,Hacking,1267,519,748,17299785
+2025,Bihar,Cyber Bullying,833,595,238,30587181
+2025,Bihar,Ransomware,565,292,273,19821467
+2025,Bihar,Social Media Fraud,2246,1676,570,66516930
+2025,Bihar,Data Theft,1227,711,516,32336178
+2025,Madhya Pradesh,Online Financial Fraud,5650,2959,2691,128910798
+2025,Madhya Pradesh,Phishing,3115,1817,1298,91949353
+2025,Madhya Pradesh,Identity Theft,2401,1305,1096,35541230
+2025,Madhya Pradesh,Hacking,1978,1000,978,92041193
+2025,Madhya Pradesh,Cyber Bullying,1161,698,463,33840455
+2025,Madhya Pradesh,Ransomware,839,346,493,38549677
+2025,Madhya Pradesh,Social Media Fraud,2826,1734,1092,79007847
+2025,Madhya Pradesh,Data Theft,1314,753,561,22153691
+2025,Odisha,Online Financial Fraud,3234,2076,1158,88599863
+2025,Odisha,Phishing,1937,741,1196,25867853
+2025,Odisha,Identity Theft,1385,863,522,18007286
+2025,Odisha,Hacking,1324,588,736,12049611
+2025,Odisha,Cyber Bullying,944,455,489,22791953
+2025,Odisha,Ransomware,579,448,131,21522159
+2025,Odisha,Social Media Fraud,1625,1002,623,80451323
+2025,Odisha,Data Theft,1154,458,696,26332582
